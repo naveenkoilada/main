@@ -1,5 +1,5 @@
 name: Playwright Test
-on: workflow_dispatch
+on: [workflow_dispatch,push]
 jobs:
   test:
     timeout-minutes: 60
